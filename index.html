@@ -27,142 +27,160 @@
   <body
     class="bg-warm-cream text-text dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300"
   >
-    <!-- HEADER -->
-    <header
-      class="sticky top-0 z-50 relative border-b border-gray-200 dark:border-slate-700 bg-warm-cream/95 dark:bg-slate-900/95 backdrop-blur-md px-6 py-4"
-    >
-      <div class="max-w-6xl mx-auto flex justify-between items-center">
-        <!-- BRAND -->
-        <a href="#home" class="flex items-center gap-3">
-          <img
-            src="roots-logo.png"
-            alt="Roots Organization logo"
-            class="h-12 w-12 object-contain"
-          />
+ 
+<!-- HEADER -->
+<header class="sticky top-0 z-50  border-b border-gray-200 dark:border-slate-700 bg-warm-cream/95 dark:bg-slate-900/95 backdrop-blur-md px-6 py-4">
 
-          <span
-            class="text-deep-forest-green dark:text-green-400 text-xl font-bold hidden sm:block"
-          >
-            Roots Organization
-          </span>
-        </a>
+  <div class="max-w-6xl mx-auto flex justify-between items-center">
 
-        <!-- DESKTOP NAV -->
-        <nav
-          class="hidden md:flex items-center gap-8 text-base text-slate-900 dark:text-slate-200 font-semibold"
-        >
-          <a
-            href="#home"
-            class="nav-link hover:text-deep-forest-green dark:hover:text-green-400 transition"
-            >Home</a
-          >
+    <!-- BRAND -->
+    <a href="#home" class="flex items-center gap-3">
+      <img
+        src="roots-logo.png"
+        alt="Roots Organization logo"
+        class="h-12 w-12 object-contain"
+      />
 
-          <a
-            href="#about"
-            class="nav-link hover:text-deep-forest-green dark:hover:text-green-400 transition"
-            >About</a
-          >
+      <span class="text-deep-forest-green dark:text-green-400 text-xl font-bold hidden sm:block">
+        Roots Organization
+      </span>
+    </a>
 
-          <a
-            href="#about"
-            class="nav-link hover:text-deep-forest-green dark:hover:text-green-400 transition"
-            >Event Details</a
-          >
+    <!-- DESKTOP NAV -->
+    <nav class="hidden md:flex items-center gap-8 text-base text-slate-900 dark:text-slate-200 font-semibold">
 
-          <a
-            href="#register"
-            class="nav-link hover:text-deep-forest-green dark:hover:text-green-400 transition"
-            >FAQ</a
-          >
-        </nav>
+      <a href="#home" class="nav-link hover:text-deep-forest-green dark:hover:text-green-400 transition">Home</a>
 
-        <!-- DESKTOP ACTIONS -->
-        <div class="hidden md:flex items-center gap-4">
-          <button
-            id="theme-toggle"
-            type="button"
-            aria-label="Switch to dark mode"
-            aria-pressed="false"
-            class="p-2.5 rounded-full border border-gray-300 dark:border-slate-600 hover:bg-gray-200 dark:hover:bg-slate-700 transition cursor-pointer"
-          >
-            <span id="theme-icon" aria-hidden="true">🌙</span>
-          </button>
+      <a href="#about" class="nav-link hover:text-deep-forest-green dark:hover:text-green-400 transition">About</a>
 
-          <a
-            href="#register"
-            class="text-milk font-semibold rounded-lg px-5 py-2.5 bg-terracotta-earth hover:opacity-90 transition"
-          >
-            Register Now
-          </a>
-        </div>
+      <a href="#about" class="nav-link hover:text-deep-forest-green dark:hover:text-green-400 transition">Event Details</a>
 
-        <!-- MOBILE ACTIONS -->
-        <div class="flex md:hidden items-center gap-3">
-          <button
-            id="mobile-theme-toggle"
-            type="button"
-            aria-label="Switch to dark mode"
-            class="p-2 rounded-full border border-gray-300 dark:border-slate-600"
-          >
-            <span id="mobile-theme-icon" aria-hidden="true">🌙</span>
-          </button>
+      <a href="#register" class="nav-link hover:text-deep-forest-green dark:hover:text-green-400 transition">FAQ</a>
 
-          <button
-            id="menu-toggle"
-            type="button"
-            aria-label="Open navigation menu"
-            aria-expanded="false"
-            aria-controls="mobile-menu"
-            class="p-2 text-deep-forest-green dark:text-green-400 text-2xl cursor-pointer"
-          >
-            <span id="menu-icon" aria-hidden="true">☰</span>
-          </button>
-        </div>
-      </div>
+    </nav>
 
-      <!-- MOBILE MENU -->
-      <nav
-        id="mobile-menu"
-        class="hidden md:hidden flex-col gap-5 pt-6 pb-4 text-slate-900 dark:text-slate-200 font-semibold"
+    <!-- DESKTOP ACTIONS -->
+    <div class="hidden md:flex items-center gap-4">
+
+      <button
+        id="theme-toggle"
+        type="button"
+        aria-label="Switch to dark mode"
+        aria-pressed="false"
+        class="p-2.5 rounded-full border border-gray-300 dark:border-slate-600 hover:bg-gray-200 dark:hover:bg-slate-700 transition cursor-pointer"
       >
-        <a
-          href="#home"
-          class="mobile-link hover:text-deep-forest-green dark:hover:text-green-400 transition"
-          >Home</a
+        <svg
+          id="theme-icon"
+          xmlns="http://www.w3.org/2000/svg"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
         >
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+        </svg>
+      </button>
 
-        <a
-          href="#about"
-          class="mobile-link hover:text-deep-forest-green dark:hover:text-green-400 transition"
-          >About</a
+      <a
+        href="#register"
+        class="text-milk font-semibold rounded-lg px-5 py-2.5 bg-terracotta-earth hover:opacity-90 transition"
+      >
+        Register Now
+      </a>
+
+    </div>
+
+    <!-- MOBILE ACTIONS -->
+    <div class="flex md:hidden items-center gap-3">
+
+      <button
+        id="mobile-theme-toggle"
+        type="button"
+        aria-label="Switch to dark mode"
+        aria-pressed="false"
+        class="p-2 rounded-full border border-gray-300 dark:border-slate-600 hover:bg-gray-200 dark:hover:bg-slate-700 transition"
+      >
+        <svg
+          id="mobile-theme-icon"
+          xmlns="http://www.w3.org/2000/svg"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
         >
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+        </svg>
+      </button>
 
-        <a
-          href="#about"
-          class="mobile-link hover:text-deep-forest-green dark:hover:text-green-400 transition"
-          >Event Details</a
+      <button
+        id="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        class="p-2 text-deep-forest-green dark:text-green-400 hover:bg-gray-200 dark:hover:bg-slate-700 rounded-lg transition cursor-pointer"
+      >
+        <svg
+          id="menu-icon"
+          xmlns="http://www.w3.org/2000/svg"
+          width="26"
+          height="26"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
         >
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
 
-        <a
-          href="#register"
-          class="mobile-link hover:text-deep-forest-green dark:hover:text-green-400 transition"
-          >FAQ</a
-        >
+    </div>
 
-        <a
-          href="#register"
-          class="mobile-link text-center text-milk bg-terracotta-earth rounded-lg px-5 py-3 hover:opacity-90 transition"
-        >
-          Register Now
-        </a>
-      </nav>
+  </div>
 
-      <!-- SCROLL PROGRESS -->
-      <div
-        id="scroll-progress"
-        class="absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-terracotta-earth"
-      ></div>
-    </header>
+  <!-- MOBILE MENU -->
+  <nav
+    id="mobile-menu"
+    class="hidden md:hidden flex-col gap-5 pt-6 pb-4 text-slate-900 dark:text-slate-200 font-semibold"
+  >
+
+    <a href="#home" class="mobile-link hover:text-deep-forest-green dark:hover:text-green-400 transition">Home</a>
+
+    <a href="#about" class="mobile-link hover:text-deep-forest-green dark:hover:text-green-400 transition">About</a>
+
+    <a href="#about" class="mobile-link hover:text-deep-forest-green dark:hover:text-green-400 transition">Event Details</a>
+
+    <a href="#register" class="mobile-link hover:text-deep-forest-green dark:hover:text-green-400 transition">FAQ</a>
+
+    <a
+      href="#register"
+      class="mobile-link text-center text-milk bg-terracotta-earth rounded-lg px-5 py-3 hover:opacity-90 transition"
+    >
+      Register Now
+    </a>
+
+  </nav>
+
+  <!-- SCROLL PROGRESS -->
+  <div
+    id="scroll-progress"
+    class="absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-terracotta-earth"
+  ></div>
+
+</header>
+
 
     <!-- HERO SECTION -->
     <section
@@ -437,110 +455,144 @@
 
     <!-- MAIN JAVASCRIPT -->
     <script>
-      // ==========================================
-      // DARK MODE
-      // ==========================================
 
-      const themeToggles = [
-        document.getElementById("theme-toggle"),
-        document.getElementById("mobile-theme-toggle"),
-      ];
+// ==========================================
+// DARK MODE
+// ==========================================
 
-      function updateThemeButton() {
-        const isDark = document.documentElement.classList.contains("dark");
+const themeToggles = [
+  document.getElementById("theme-toggle"),
+  document.getElementById("mobile-theme-toggle"),
+];
 
-        document.getElementById("theme-icon").textContent = isDark
-          ? "☀️"
-          : "🌙";
+function updateThemeButton() {
+  const isDark = document.documentElement.classList.contains("dark");
 
-        document.getElementById("mobile-theme-icon").textContent = isDark
-          ? "☀️"
-          : "🌙";
+  const sunIcon = `
+    <circle cx="12" cy="12" r="4"/>
+    <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+  `;
 
-        themeToggles.forEach((button) => {
-          if (button) {
-            button.setAttribute(
-              "aria-label",
-              isDark ? "Switch to light mode" : "Switch to dark mode",
-            );
+  const moonIcon = `
+    <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.463.402.807a6.5 6.5 0 0 0 8.268 8.268c.344-.215.829-.003.803.397Z"/>
+  `;
 
-            button.setAttribute("aria-pressed", String(isDark));
-          }
-        });
-      }
+  const icon = isDark ? sunIcon : moonIcon;
 
-      updateThemeButton();
+  const desktopIcon = document.getElementById("theme-icon");
+  const mobileIcon = document.getElementById("mobile-theme-icon");
 
-      themeToggles.forEach((button) => {
-        button?.addEventListener("click", () => {
-          const isDark = document.documentElement.classList.toggle("dark");
+  if (desktopIcon) desktopIcon.innerHTML = icon;
+  if (mobileIcon) mobileIcon.innerHTML = icon;
 
-          localStorage.setItem("theme", isDark ? "dark" : "light");
+  themeToggles.forEach((button) => {
+    if (button) {
+      button.setAttribute(
+        "aria-label",
+        isDark ? "Switch to light mode" : "Switch to dark mode"
+      );
 
-          updateThemeButton();
-        });
-      });
+      button.setAttribute("aria-pressed", String(isDark));
+    }
+  });
+}
 
-      // ==========================================
-      // HAMBURGER MENU
-      // ==========================================
+// Initialize theme icons
+updateThemeButton();
 
-      const menuToggle = document.getElementById("menu-toggle");
-      const mobileMenu = document.getElementById("mobile-menu");
-      const menuIcon = document.getElementById("menu-icon");
+// Theme switching
+themeToggles.forEach((button) => {
+  button?.addEventListener("click", () => {
+    const isDark = document.documentElement.classList.toggle("dark");
 
-      function closeMenu() {
-        mobileMenu.classList.add("hidden");
-        mobileMenu.classList.remove("flex");
+    localStorage.setItem("theme", isDark ? "dark" : "light");
 
-        menuIcon.textContent = "☰";
+    updateThemeButton();
+  });
+});
 
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation menu");
-      }
 
-      function openMenu() {
-        mobileMenu.classList.remove("hidden");
-        mobileMenu.classList.add("flex");
+// ==========================================
+// HAMBURGER MENU
+// ==========================================
 
-        menuIcon.textContent = "✕";
+const menuToggle = document.getElementById("menu-toggle");
+const mobileMenu = document.getElementById("mobile-menu");
+const menuIcon = document.getElementById("menu-icon");
 
-        menuToggle.setAttribute("aria-expanded", "true");
-        menuToggle.setAttribute("aria-label", "Close navigation menu");
-      }
+// Close menu
+function closeMenu() {
+  if (!mobileMenu || !menuToggle || !menuIcon) return;
 
-      menuToggle.addEventListener("click", () => {
-        const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+  mobileMenu.classList.add("hidden");
+  mobileMenu.classList.remove("flex");
 
-        isOpen ? closeMenu() : openMenu();
-      });
+  menuIcon.innerHTML = `
+    <path d="M4 6h16M4 12h16M4 18h16"/>
+  `;
 
-      document.querySelectorAll(".mobile-link").forEach((link) => {
-        link.addEventListener("click", closeMenu);
-      });
+  menuToggle.setAttribute("aria-expanded", "false");
+  menuToggle.setAttribute("aria-label", "Open navigation menu");
+}
 
-      document.addEventListener("click", (event) => {
-        if (
-          !mobileMenu.contains(event.target) &&
-          !menuToggle.contains(event.target)
-        ) {
-          closeMenu();
-        }
-      });
+// Open menu
+function openMenu() {
+  if (!mobileMenu || !menuToggle || !menuIcon) return;
 
-      document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape") {
-          const wasOpen = menuToggle.getAttribute("aria-expanded") === "true";
+  mobileMenu.classList.remove("hidden");
+  mobileMenu.classList.add("flex");
 
-          closeMenu();
+  menuIcon.innerHTML = `
+    <path d="m18 6-12 12M6 6l12 12"/>
+  `;
 
-          if (wasOpen) menuToggle.focus();
-        }
-      });
+  menuToggle.setAttribute("aria-expanded", "true");
+  menuToggle.setAttribute("aria-label", "Close navigation menu");
+}
 
-      window.addEventListener("resize", () => {
-        if (window.innerWidth >= 768) closeMenu();
-      });
+// Toggle menu
+menuToggle?.addEventListener("click", () => {
+  const isOpen =
+    menuToggle.getAttribute("aria-expanded") === "true";
+
+  isOpen ? closeMenu() : openMenu();
+});
+
+// Close menu after clicking a navigation link
+document.querySelectorAll(".mobile-link").forEach((link) => {
+  link.addEventListener("click", closeMenu);
+});
+
+// Close menu when clicking outside
+document.addEventListener("click", (event) => {
+  if (
+    mobileMenu &&
+    menuToggle &&
+    !mobileMenu.contains(event.target) &&
+    !menuToggle.contains(event.target)
+  ) {
+    closeMenu();
+  }
+});
+
+// Close menu using Escape
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    const wasOpen =
+      menuToggle?.getAttribute("aria-expanded") === "true";
+
+    closeMenu();
+
+    if (wasOpen) menuToggle.focus();
+  }
+});
+
+// Close menu when switching to desktop
+window.addEventListener("resize", () => {
+  if (window.innerWidth >= 768) {
+    closeMenu();
+  }
+});
 
       // ==========================================
       // CINEMATIC MOTION SYSTEM
