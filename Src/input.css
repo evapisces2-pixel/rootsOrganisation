@@ -1,0 +1,259 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source "../../Tutorials/";
+@source "../../../Projects/";
+
+/*custom Themes*/
+
+/*Reusable Components*/
+@utility nyx-card {
+  @apply bg-dark rounded-lg p-6 shadow-lg flex flex-col border-primary-light border-2;
+}
+
+@utility primary-btn {
+  @apply bg-primary text-white rounded-lg font-semibold hover:scale-105 transition duration-300 px-4 py-2;
+}
+
+@utility secondary-btn {
+  @apply bg-transparent border-primary-light border-2 rounded-lg text-cyan-500 font-semibold hover:bg-primary-light px-4 py-2 hover:text-dark transition duration-300;
+}
+
+/*Landing page*/
+@theme {
+  /*practice*/
+  --color-dark: #10172a;
+  --color-primary-light: #00e5ff;
+  --color-primary: #245bff;
+  --color-secondary: #aab8d1;
+  /*Colors*/
+  --color-ivory: #f8f7f4;
+  --color-charcoal: #191a23;
+  --color-violet: #7657f6;
+  --color-lavender: #eae5ff;
+  --color-slate: #777985;
+  --color-border: #e7e5e0;
+
+  --color-mint: #f0fdee;
+  --color-sage: #b8d2c4;
+  --color-forest: #815c49;
+  --color-scarlet: #261a66;
+  --color-orange: #ef5f18;
+  --color-milk: #ffffff;
+  --color-dirty: #142800;
+  --color-luminous: #5de372;
+
+  --color-deep-forest-green: #1e4620;
+  --color-warm-cream: #f8f6f0;
+  --color-terracotta-earth: #c86d51;
+  --color-Soft-sand: #eae5d9;
+  --color-text: #1a241b;
+
+  /*Typography*/
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+}
+
+/* Scroll reveal animations */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Reveal from left */
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: all 0.8s ease;
+}
+
+.reveal-left.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Reveal from right */
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: all 0.8s ease;
+}
+
+.reveal-right.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Image hover */
+
+.image-motion {
+  overflow: hidden;
+}
+
+.image-motion img {
+  transition: transform 0.7s ease;
+}
+
+.image-motion:hover img {
+  transform: scale(1.06);
+}
+
+/* Button motion */
+
+.motion-btn {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.motion-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Respect accessibility preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-left,
+  .reveal-right,
+  .image-motion img,
+  .motion-btn {
+    transition: none;
+    transform: none;
+  }
+
+  .reveal,
+  .reveal-left,
+  .reveal-right {
+    opacity: 1;
+  }
+}
+
+/* Navbar link underline animation */
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background: currentColor;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Card hover movement */
+
+.motion-card {
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.motion-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* =================================
+   CINEMATIC MOTION STYLES
+================================= */
+
+/* Headline rendering */
+.hero-line {
+  will-change: transform;
+}
+
+/* Hero image 3D rendering */
+#hero-visual {
+  transform-origin: center center;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* Hero parallax */
+#hero-content {
+  will-change: transform;
+}
+
+/* Marquee animation */
+.marquee-track {
+  animation: marquee-scroll 28s linear infinite;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause ticker on hover */
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Card hover effect */
+.expect-card {
+  transition:
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.expect-card:hover {
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
+  border-color: #4ade80;
+}
+
+/* Button interaction */
+.motion-btn {
+  display: inline-block;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.motion-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+}
